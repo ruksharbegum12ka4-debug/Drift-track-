@@ -27,8 +27,7 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Setup Android
-        uses: android-actions/setup-android@v3
+    
 
       - name: Create Android project
         run: |
